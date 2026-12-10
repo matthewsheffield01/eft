@@ -4,7 +4,7 @@ Specifically, EFT fuses and adapts key components of Dual Process Theory, Embodi
 
 Note: Because there is widespread disagreement about the meaning of the word *consciousness*, this framework generally avoids using the term and instead decomposes the properties that it is generally believed to have, in the hopes that doing so will be more productive for conceptual and research purposes.
 
-File listing and description.
-- **Epistemic Flux Theory Glossary.md** -- The full EFT glossary. At more than 13,000 words, the file is too big for most language models to ingest within a single pass.
+File listing and description:
+- **eft-glossary.md** -- The full EFT glossary. At more than 13,000 words, the file is too big for most language models to ingest within a single pass.
 - **technical-summary.md** -- A somewhat brief summary for philosophically and technically informed readers. About 2,800 words.
 - **eft-and-other-theories.md** -- Compares and contrasts the ontology of cognition of EFT versus more narrowly cognition-focused theories such as property dualism, Integrated Information Theory, Global Workspace Theory, etc.
